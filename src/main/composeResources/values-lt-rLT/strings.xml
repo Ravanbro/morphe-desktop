@@ -860,7 +860,7 @@
     <string name="settings_dev_validate_label">Pirštų atspaudų validavimas</string>
     <string name="settings_dev_validate_desc">Tikrinti, ar kiekvienas match() atitinka tik vieną metodą (lėtesnis pataisymas, skirtas pataisų testavimui)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK tikrinimas</string>
-    <string name="settings_dev_verify_sdk_desc">Tikrinti pataisytą DEX ir APK naudojant Android SDK įrankius (d8, zipalign). Gali pranešti apie klaidingus teigiamus rezultatus</string>
+    <string name="settings_dev_verify_sdk_desc">Tikrinti pataisytą DEX ir APK naudojant "Android SDK" įrankius (d8, zipalign). Originalioje programėlėje jau esančios DEX problemos yra ignoruojamos</string>
     <string name="settings_dev_sdk_path_label">Android SDK katalogas</string>
     <string name="settings_dev_sdk_path_auto">Automatiškai aptikta</string>
     <string name="settings_dev_sdk_not_found">Android SDK nerasta. Nustatykite ANDROID_HOME arba pasirinkite SDK katalogą</string>

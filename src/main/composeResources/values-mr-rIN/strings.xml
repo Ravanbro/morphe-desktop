@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">फिंगरप्रिंट व्हॅलिडेशन</string>
     <string name="settings_dev_validate_desc">प्रत्येक match() फक्त एकाच पद्धतीशी जुळते याची पडताळणी करा (पॅच टेस्टिंगसाठी संथ पॅचिंग)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK पडताळणी</string>
-    <string name="settings_dev_verify_sdk_desc">Android SDK टूल्स (d8, zipalign) वापरून पॅच केलेले DEX आणि APK पडताळून पहा. यामुळे चुकीचे पॉझिटिव्ह अहवाल मिळू शकतात</string>
+    <string name="settings_dev_verify_sdk_desc">Android SDK टूल्स (d8, zipalign) वापरून पॅच केलेले DEX आणि APK पडताळून पहा. मूळ ॲपमध्ये आधीपासून असलेल्या DEX समस्यांकडे दुर्लक्ष केले जाते</string>
     <string name="settings_dev_sdk_path_label">Android SDK डिरेक्टरी</string>
     <string name="settings_dev_sdk_path_auto">स्वयंचलितपणे शोधले</string>
     <string name="settings_dev_sdk_not_found">Android SDK सापडले नाही. ANDROID_HOME सेट करा किंवा SDK डिरेक्टरी शोधण्यासाठी ब्राउझ करा</string>

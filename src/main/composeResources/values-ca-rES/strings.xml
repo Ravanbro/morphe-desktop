@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Validació de l'empremta</string>
     <string name="settings_dev_validate_desc">Valida que cada match() coincideixi amb un sol mètode (patxat més lent, per a proves de patxes)</string>
     <string name="settings_dev_verify_sdk_label">Verificació de l'SDK d'Android</string>
-    <string name="settings_dev_verify_sdk_desc">Verifica el DEX i l'APK patxats amb les eines de l'Android SDK (d8, zipalign). Podrien informar de falsos positius</string>
+    <string name="settings_dev_verify_sdk_desc">Verifica el DEX i l'APK patxats amb les eines d'Android SDK (d8, zipalign). Es ignoren els problemes de DEX que l'aplicació original ja tingui</string>
     <string name="settings_dev_sdk_path_label">Directori de l'Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Detectat automàticament</string>
     <string name="settings_dev_sdk_not_found">No s'ha trobat l'Android SDK. Configura ANDROID_HOME o busca el directori de l'SDK</string>

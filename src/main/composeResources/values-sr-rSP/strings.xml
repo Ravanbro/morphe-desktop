@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Валидација отиска прста</string>
     <string name="settings_dev_validate_desc">Валидирај да сваки match() одговара само једној методи (спорији патчинг, за тестирање патчева)</string>
     <string name="settings_dev_verify_sdk_label">Верификација Android SDK-а</string>
-    <string name="settings_dev_verify_sdk_desc">Верификујте патчиране DEX и APK помоћу Android SDK алата (d8, zipalign). Могу се јавити лажно позитивни резултати</string>
+    <string name="settings_dev_verify_sdk_desc">Верификујте patched DEX и APK помоћу Android SDK алата (d8, zipalign). DEX проблеми које оригинална апликација већ има се игноришу</string>
     <string name="settings_dev_sdk_path_label">Android SDK директоријум</string>
     <string name="settings_dev_sdk_path_auto">Аутоматски детектовано</string>
     <string name="settings_dev_sdk_not_found">Android SDK није пронађен. Подесите ANDROID_HOME или претражите директоријум SDK-а</string>

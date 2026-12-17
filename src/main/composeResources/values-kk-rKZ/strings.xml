@@ -861,7 +861,7 @@
     <string name="settings_dev_validate_label">Саусақ ізін тексеру</string>
     <string name="settings_dev_validate_desc">Әрбір match() тек бір әдіспен сәйкес келетінін тексеру (патчтау баяулайды, патчты тестілеу үшін)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK тексеруі</string>
-    <string name="settings_dev_verify_sdk_desc">Патчтелген DEX және APK файлдарын Android SDK құралдарымен (d8, zipalign) тексеру. Жалған оң нәтижелер болуы мүмкін</string>
+    <string name="settings_dev_verify_sdk_desc">Патчтелген DEX және APK файлдарын Android SDK құралдарымен (d8, zipalign) тексеру. Түпнұсқа қосымшадағы DEX мәселелері ескерілмейді</string>
     <string name="settings_dev_sdk_path_label">Android SDK каталогы</string>
     <string name="settings_dev_sdk_path_auto">Автоматты түрде анықталды</string>
     <string name="settings_dev_sdk_not_found">Android SDK табылмады. ANDROID_HOME айнымалысын орнатыңыз немесе SDK каталогын іздеңіз</string>

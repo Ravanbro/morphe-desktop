@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Validace otisku</string>
     <string name="settings_dev_validate_desc">Ověřuje, zda každý match() odpovídá pouze jedné metodě (pomalejší záplatování, pro testování záplat)</string>
     <string name="settings_dev_verify_sdk_label">Ověření Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Ověřte upravený DEX a APK pomocí nástrojů Android SDK (d8, zipalign). Může dojít k falešně pozitivním výsledkům</string>
+    <string name="settings_dev_verify_sdk_desc">Ověřte upravený DEX a APK pomocí nástrojů Android SDK (d8, zipalign). Problémy s DEX, které původní aplikace již měla, jsou ignorovány</string>
     <string name="settings_dev_sdk_path_label">Adresář Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Automaticky detekováno</string>
     <string name="settings_dev_sdk_not_found">Android SDK nebylo nalezeno. Nastavte ANDROID_HOME nebo vyhledejte adresář SDK</string>

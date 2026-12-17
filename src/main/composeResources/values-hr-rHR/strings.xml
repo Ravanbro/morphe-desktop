@@ -900,7 +900,7 @@ Ovo nije službeno podržana verzija. Zakrpe će najvjerojatnije propasti</strin
     <string name="settings_dev_validate_label">Validacija otiska prsta</string>
     <string name="settings_dev_validate_desc">Potvrdi da svaki match() odgovara samo jednoj metodi (sporije zakrpljivanje, za testiranje zakrpa)</string>
     <string name="settings_dev_verify_sdk_label">Provjera Android SDK-a</string>
-    <string name="settings_dev_verify_sdk_desc">Provjeri zakrpljeni DEX i APK pomoću Android SDK alata (d8, zipalign). Može prijaviti pogrešne pozitivne rezultate</string>
+    <string name="settings_dev_verify_sdk_desc">Provjerite zakrpljeni DEX i APK pomoću Android SDK alata (d8, zipalign). Problemi s DEX-om koje je originalna aplikacija već imala ignoriraju se</string>
     <string name="settings_dev_sdk_path_label">Android SDK direktorij</string>
     <string name="settings_dev_sdk_path_auto">Automatski otkriveno</string>
     <string name="settings_dev_sdk_not_found">Android SDK nije pronađen. Postavite ANDROID_HOME ili pretražite SDK direktorij</string>

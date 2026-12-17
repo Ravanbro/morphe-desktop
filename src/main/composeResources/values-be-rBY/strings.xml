@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Валідацыя адбітка</string>
     <string name="settings_dev_validate_desc">Праверыць, што кожны match() адпавядае толькі аднаму метаду (павольнейшае патчаванне, для тэставання патчаў)</string>
     <string name="settings_dev_verify_sdk_label">Верыфікацыя Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Праверце патчаныя DEX і APK з дапамогай інструментаў Android SDK (d8, zipalign). Магчыма, будуць ілжывыя спрацоўванні</string>
+    <string name="settings_dev_verify_sdk_desc">Праверце патчаныя DEX і APK з дапамогай інструментаў Android SDK (d8, zipalign). Праблемы DEX, якія ўжо былі ў арыгінальнай праграме, ігнаруюцца</string>
     <string name="settings_dev_sdk_path_label">Дырэкторыя Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Вызначана аўтаматычна</string>
     <string name="settings_dev_sdk_not_found">Android SDK не знойдзены. Усталюйце ANDROID_HOME або выберыце дырэкторыю SDK</string>

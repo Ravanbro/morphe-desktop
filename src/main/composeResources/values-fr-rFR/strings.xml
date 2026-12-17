@@ -129,7 +129,7 @@
     <string name="adb_error_storage">Espace de stockage insuffisant sur l'appareil</string>
     <string name="adb_error_invalid_apk">Fichier APK invalide</string>
     <string name="adb_error_no_certificates">L'APK n'est pas correctement signé</string>
-    <string name="adb_error_update_incompatible">Mise à jour incompatible, les signatures ne correspondent pas. Désinstallez d'abord l'application existante de chaque utilisateur et profil (par ex. profil professionnel, Espace privé, Dossier sécurisé)</string>
+    <string name="adb_error_update_incompatible">Mise à jour incompatible : les signatures ne correspondent pas. Désinstallez d'abord l'application existante de tous les utilisateurs et de tous les profils (par ex. : profil professionnel, Espace Privé, Dossier Sécurisé)</string>
     <string name="adb_error_user_restricted">Installation restreinte par les paramètres utilisateur</string>
     <string name="adb_error_verification_failure">Échec de la vérification du paquet</string>
     <string name="adb_error_generic">Échec de l'installation : %1$s</string>
@@ -218,7 +218,7 @@
     <string name="home_app_row_on_device_with_version">Sur l'appareil · v%1$s</string>
     <string name="home_app_row_on_device_not_signed">Sur l'appareil · non signée par Morphe</string>
     <string name="home_app_row_on_device_with_version_not_signed">Sur l'appareil · v%1$s · non signée par Morphe</string>
-    <string name="home_app_row_patched_as">Patché en tant que %1$s</string>
+    <string name="home_app_row_patched_as">Patchée en tant que %1$s</string>
     <string name="home_app_row_update_available_badge">Mise à jour disponible</string>
     <string name="home_app_row_modified_badge">Modifié</string>
     <string name="home_app_row_apk_missing_badge">APK manquant</string>
@@ -896,7 +896,7 @@
     <string name="settings_dev_validate_label">Validation de l'empreinte numérique</string>
     <string name="settings_dev_validate_desc">Valider que chaque match() ne correspond qu'à une seule méthode (patching plus lent, pour les tests de patch)</string>
     <string name="settings_dev_verify_sdk_label">Vérification du SDK Android</string>
-    <string name="settings_dev_verify_sdk_desc">Vérifier le DEX et l'APK patchés avec les outils du SDK Android (d8, zipalign). Peut signaler des faux positifs</string>
+    <string name="settings_dev_verify_sdk_desc">Vérifier le DEX et l'APK patché avec des outils du SDK Android (d8, zipalign). Les problèmes DEX déjà présents dans l'application d'origine sont ignorés</string>
     <string name="settings_dev_sdk_path_label">Répertoire du SDK Android</string>
     <string name="settings_dev_sdk_path_auto">Détecté automatiquement</string>
     <string name="settings_dev_sdk_not_found">SDK Android introuvable. Définissez ANDROID_HOME ou recherchez le répertoire du SDK Android</string>

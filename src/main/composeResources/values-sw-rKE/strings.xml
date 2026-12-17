@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Uthibitisho wa fingerprint</string>
     <string name="settings_dev_validate_desc">Thibitisha kwamba kila match() inalingana na njia moja tu (patching ya polepole, kwa ajili ya upimaji wa patch)</string>
     <string name="settings_dev_verify_sdk_label">Uhakiki wa Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Thibitisha DEX na APK zilizorekebishwa kwa zana za Android SDK (d8, zipalign). Inaweza kutoa ripoti za makosa ya chanya</string>
+    <string name="settings_dev_verify_sdk_desc">Thibitisha DEX na APK zilizopachwa kwa zana za Android SDK (d8, zipalign). Matatizo ya DEX ambayo programu asili tayari inayo yanapuuzwa</string>
     <string name="settings_dev_sdk_path_label">Saraka ya Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Imegunduliwa kiotomatiki</string>
     <string name="settings_dev_sdk_not_found">Android SDK haijapatikana. Weka ANDROID_HOME au tafuta saraka ya SDK</string>

@@ -900,7 +900,7 @@ Esta no es una versión compatible oficialmente. Es muy probable que los parches
     <string name="settings_dev_validate_label">Validación de huella digital</string>
     <string name="settings_dev_validate_desc">Valida que cada match() coincida con un solo método (parcheo más lento, para pruebas de parches)</string>
     <string name="settings_dev_verify_sdk_label">Verificación del SDK de Android</string>
-    <string name="settings_dev_verify_sdk_desc">Verificar el DEX y el APK parcheados con las herramientas del Android SDK (d8, zipalign). Puede informar falsos positivos</string>
+    <string name="settings_dev_verify_sdk_desc">Verificar el DEX y el APK parcheados con las herramientas del Android SDK (d8, zipalign). Se ignoran los problemas de DEX que la aplicación original ya tenga</string>
     <string name="settings_dev_sdk_path_label">Directorio del Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Detectado automáticamente</string>
     <string name="settings_dev_sdk_not_found">Android SDK no encontrado. Establece ANDROID_HOME o busca el directorio del SDK</string>

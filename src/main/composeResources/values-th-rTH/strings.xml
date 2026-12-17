@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">การตรวจสอบลายนิ้วมือ</string>
     <string name="settings_dev_validate_desc">ตรวจสอบว่าแต่ละ match() ตรงกับเมธอดเพียงเมธอดเดียวเท่านั้น (การแพตช์จะช้าลง ใช้สำหรับการทดสอบแพตช์)</string>
     <string name="settings_dev_verify_sdk_label">การตรวจสอบ Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">ตรวจสอบ DEX และ APK ที่แพตช์แล้วด้วยเครื่องมือ Android SDK (d8, zipalign) อาจรายงานผลบวกปลอม</string>
+    <string name="settings_dev_verify_sdk_desc">ตรวจสอบ DEX และ APK ที่ผ่านการแพตช์แล้วด้วยเครื่องมือ Android SDK (d8, zipalign) โดยจะละเว้นปัญหา DEX ที่มีอยู่ในแอปต้นฉบับอยู่แล้ว</string>
     <string name="settings_dev_sdk_path_label">ไดเรกทอรี Android SDK</string>
     <string name="settings_dev_sdk_path_auto">ตรวจพบโดยอัตโนมัติ</string>
     <string name="settings_dev_sdk_not_found">ไม่พบ Android SDK โปรดตั้งค่า ANDROID_HOME หรือเรียกดูเพื่อหาไดเรกทอรี SDK</string>

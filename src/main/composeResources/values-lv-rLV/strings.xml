@@ -864,7 +864,7 @@
     <string name="settings_dev_validate_label">Fingerprint validēšana</string>
     <string name="settings_dev_validate_desc">Validēt, ka katrs match() atbilst tikai vienai metodei (lēnāka lāpīšana, lāpījumu testēšanai)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK verificēšana</string>
-    <string name="settings_dev_verify_sdk_desc">Verificēt patched DEX un APK ar Android SDK rīkiem (d8, zipalign). Var ziņot par kļūdainiem pozitīviem rezultātiem</string>
+    <string name="settings_dev_verify_sdk_desc">Pārbaudi patched DEX un APK ar Android SDK rīkiem (d8, zipalign). DEX problēmas, kas jau bija oriģinālajā lietotnē, tiek ignorētas</string>
     <string name="settings_dev_sdk_path_label">Android SDK katalogs</string>
     <string name="settings_dev_sdk_path_auto">Automātiski noteikts</string>
     <string name="settings_dev_sdk_not_found">Android SDK netika atrasts. Iestatiet ANDROID_HOME vai meklējiet SDK katalogu</string>

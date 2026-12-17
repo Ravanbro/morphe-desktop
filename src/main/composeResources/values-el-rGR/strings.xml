@@ -862,7 +862,7 @@
     <string name="settings_dev_validate_label">Επαλήθευση αποτυπώματος</string>
     <string name="settings_dev_validate_desc">Επαλήθευση ότι κάθε match() αντιστοιχεί σε μόνο μία μέθοδο (πιο αργό patching, για δοκιμή patch)</string>
     <string name="settings_dev_verify_sdk_label">Επαλήθευση Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Επαληθεύστε τα τροποποιημένα DEX και APK με τα εργαλεία του Android SDK (d8, zipalign). Ενδέχεται να αναφέρονται ψευδώς θετικά αποτελέσματα</string>
+    <string name="settings_dev_verify_sdk_desc">Επαληθεύστε το τροποποιημένο DEX και APK με τα εργαλεία του Android SDK (d8, zipalign). Τα προβλήματα DEX που έχει ήδη η αρχική εφαρμογή αγνοούνται</string>
     <string name="settings_dev_sdk_path_label">Κατάλογος Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Αυτόματη ανίχνευση</string>
     <string name="settings_dev_sdk_not_found">Το Android SDK δεν βρέθηκε. Ορίστε το ANDROID_HOME ή αναζητήστε τον κατάλογο του SDK</string>

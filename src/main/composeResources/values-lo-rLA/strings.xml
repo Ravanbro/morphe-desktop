@@ -861,7 +861,7 @@
     <string name="settings_dev_validate_label">ການກວດສອບລາຍນິ້ວມື</string>
     <string name="settings_dev_validate_desc">ກວດສອບວ່າແຕ່ລະ match() ກົງກັບພຽງ method ດຽວເທົ່ານັ້ນ (ການ patch ຈະຊ້າລົງ, ສຳລັບການທົດສອບ patch)</string>
     <string name="settings_dev_verify_sdk_label">ການຢືນຢັນ Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">ກວດສອບ DEX ແລະ APK ທີ່ຖືກປັບແກ້ດ້ວຍເຄື່ອງມື Android SDK (d8, zipalign). ອາດຈະມີການລາຍງານຜົນບວກປອມ</string>
+    <string name="settings_dev_verify_sdk_desc">ກວດສອບ DEX ແລະ APK ທີ່ຖືກປັບປຸງດ້ວຍເຄື່ອງມື Android SDK (d8, zipalign). ບັນຫາ DEX ທີ່ແອັບຕົ້ນສະບັບມີຢູ່ແລ້ວຈະຖືກລະເວັ້ນ</string>
     <string name="settings_dev_sdk_path_label">ໂຟນເດີ Android SDK</string>
     <string name="settings_dev_sdk_path_auto">ກວດພົບໂດຍອັດຕະໂນມັດ</string>
     <string name="settings_dev_sdk_not_found">ບໍ່ພົບ Android SDK. ກຳນົດ ANDROID_HOME ຫຼື ຄົ້ນຫາໂຟນເດີ SDK</string>

@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Fingerprint tekshiruvi</string>
     <string name="settings_dev_validate_desc">Har bir match() faqat bitta metodga mos kelishini tekshirish (patchlash sekinroq kechadi, patchlarni test qilish uchun)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK tekshiruvi</string>
-    <string name="settings_dev_verify_sdk_desc">Patch qilingan DEX va APKni Android SDK vositalari (d8, zipalign) yordamida tekshiring. Xato ijobiy natijalar berishi mumkin</string>
+    <string name="settings_dev_verify_sdk_desc">Patchlangan DEX va APK fayllarini Android SDK vositalari (d8, zipalign) yordamida tekshirish. Asl ilovada mavjud bo"lgan DEX muammolari e"tiborsiz qoldiriladi</string>
     <string name="settings_dev_sdk_path_label">Android SDK katalogi</string>
     <string name="settings_dev_sdk_path_auto">Avtomatik aniqlandi</string>
     <string name="settings_dev_sdk_not_found">Android SDK topilmadi. ANDROID_HOME ni sozlang yoki SDK katalogini qidiring</string>

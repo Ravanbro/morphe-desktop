@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">ফিঙ্গারপ্ৰিন্ট বৈধকৰণ</string>
     <string name="settings_dev_validate_desc">পৰীক্ষা কৰক যে প্ৰতিটো match() ৰ কেৱল এটা পদ্ধতিৰ সৈতে মিল আছে (পেচিং ধীৰ হ'ব, পেচ টেষ্টিংৰ বাবে)</string>
     <string name="settings_dev_verify_sdk_label">Android SDKৰ সত্যতা পৰীক্ষা</string>
-    <string name="settings_dev_verify_sdk_desc">Android SDK টুলস (d8, zipalign) ৰ সৈতে patched DEX আৰু APK ভেরিফাই কৰক। ই ভুল পজিটিভ ৰিপৰ্ট কৰিব পাৰে</string>
+    <string name="settings_dev_verify_sdk_desc">Android SDK টুলস (d8, zipalign) ৰ সহায়ত patched DEX আৰু APK পৰীক্ষা কৰক। মূল এপটোত ইতিমধ্যে থকা DEX সমস্যাবোৰক আওকাণ কৰা হয়</string>
     <string name="settings_dev_sdk_path_label">Android SDK ডাইৰেক্টৰী</string>
     <string name="settings_dev_sdk_path_auto">অটো-ডিটেক্ট কৰা হৈছে</string>
     <string name="settings_dev_sdk_not_found">Android SDK বিচাৰি পোৱা নগ’ল। ANDROID_HOME ছেট কৰক বা SDK ডাইৰেক্টৰীৰ বাবে ব্ৰাউজ কৰক</string>

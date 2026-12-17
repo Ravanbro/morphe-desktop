@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Validacija otiska</string>
     <string name="settings_dev_validate_desc">Validirajte da svaki match() odgovara samo jednoj metodi (sporije zakrpljivanje, za testiranje zakrpa)</string>
     <string name="settings_dev_verify_sdk_label">Verifikacija Android SDK-a</string>
-    <string name="settings_dev_verify_sdk_desc">Proverite zakrpljeni DEX i APK pomoću Android SDK alata (d8, zipalign). Mogu se javiti lažni pozitivni rezultati</string>
+    <string name="settings_dev_verify_sdk_desc">Proverite patched DEX i APK pomoću Android SDK alata (d8, zipalign). Problemi sa DEX-om koje originalna aplikacija već ima se ignorišu</string>
     <string name="settings_dev_sdk_path_label">Android SDK direktorijum</string>
     <string name="settings_dev_sdk_path_auto">Automatski detektovano</string>
     <string name="settings_dev_sdk_not_found">Android SDK nije pronađen. Podesite ANDROID_HOME ili pronađite SDK direktorijum</string>

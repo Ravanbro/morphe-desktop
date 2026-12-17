@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Хурууны хээний баталгаажуулалт</string>
     <string name="settings_dev_validate_desc">match() бүр зөвхөн нэг функцтэй тохирч байгааг шалгах (патчлах хугацаа удааширна, патчыг туршихад зориулагдсан)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK шалгалт</string>
-    <string name="settings_dev_verify_sdk_desc">Android SDK-ийн хэрэгслүүдээр (d8, zipalign) засварласан DEX болон APK-г шалгана. Хуурамч эерэг илэрц гарч магадгүй</string>
+    <string name="settings_dev_verify_sdk_desc">Зассан DEX болон APK-г Android SDK хэрэгслүүдээр (d8, zipalign) шалгах. Эх аппликейшнд аль хэдийн байгаа DEX-ийн алдаануудыг үл тоомсорлоно</string>
     <string name="settings_dev_sdk_path_label">Android SDK-ийн хавтас</string>
     <string name="settings_dev_sdk_path_auto">Автоматаар илрэв</string>
     <string name="settings_dev_sdk_not_found">Android SDK олдсонгүй. ANDROID_HOME-ийг тохируулах эсвэл SDK-ийн хавтсыг хайж олно уу</string>

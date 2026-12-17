@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Bailíochtú méarloirg</string>
     <string name="settings_dev_validate_desc">Deimhnigh nach meaitseálann gach match() ach modh amháin (paiteáil níos moille, le haghaidh tástáil paiste)</string>
     <string name="settings_dev_verify_sdk_label">Fíorú Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Fíoraigh comhaid DEX agus APK paisteáilte le huirlisí Android SDK (d8, zipalign). D’fhéadfadh torthaí dearfacha bréagacha a bheith i gceist.</string>
+    <string name="settings_dev_verify_sdk_desc">Fíoraigh na comhaid DEX agus APK paisteáilte trí úsáid a bhaint as uirlisí Android SDK (d8, zipalign). Déantar neamhaird ar fhadhbanna DEX a bhí sa bhunfheidhmchlár cheana féin.</string>
     <string name="settings_dev_sdk_path_label">Eolaire Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Braite go huathoibríoch</string>
     <string name="settings_dev_sdk_not_found">Níor aimsíodh an Android SDK. Socraigh ANDROID_HOME nó brabhsáil chun an eolaire SDK a aimsiú.</string>

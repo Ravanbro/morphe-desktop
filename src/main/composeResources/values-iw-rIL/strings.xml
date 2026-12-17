@@ -863,7 +863,7 @@
     <string name="settings_dev_validate_label">אימות טביעת אצבע</string>
     <string name="settings_dev_validate_desc">אימות שכל match() תואם למתודה אחת בלבד (תיקון איטי יותר, לבדיקת תיקונים)</string>
     <string name="settings_dev_verify_sdk_label">אימות Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">אימות DEX ו-APK שעברו תיקון באמצעות כלי Android SDK (d8, zipalign). עשויים להופיע דיווחים שגויים</string>
+    <string name="settings_dev_verify_sdk_desc">אימות DEX ו-APK שעברו תיקון באמצעות כלי Android SDK (d8, zipalign). בעיות DEX שכבר קיימות באפליקציה המקורית יזכו להתעלמות</string>
     <string name="settings_dev_sdk_path_label">ספריית Android SDK</string>
     <string name="settings_dev_sdk_path_auto">זוהה באופן אוטומטי</string>
     <string name="settings_dev_sdk_not_found">Android SDK לא נמצא. הגדר את ANDROID_HOME או דפדף כדי למצוא את ספריית ה-SDK</string>

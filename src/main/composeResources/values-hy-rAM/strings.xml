@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Մատնահետքի վալիդացիա</string>
     <string name="settings_dev_validate_desc">Վալիդացնել, որ յուրաքանչյուր match() համապատասխանում է միայն մեկ մեթոդի (ավելի դանդաղ փաթեթավորում, փաթեթների թեստավորման համար)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK-ի վերիֆիկացիա</string>
-    <string name="settings_dev_verify_sdk_desc">Ստուգեք փոփոխված DEX-ը և APK-ն Android SDK գործիքների (d8, zipalign) միջոցով: Հնարավոր է կեղծ դրական արդյունքների հայտնաբերում</string>
+    <string name="settings_dev_verify_sdk_desc">Ստուգել փոփոխված DEX-ը և APK-ն Android SDK գործիքների (d8, zipalign) միջոցով: Բնօրինակ հավելվածի արդեն իսկ եղած DEX խնդիրները անտեսվում են</string>
     <string name="settings_dev_sdk_path_label">Android SDK թղթապանակ</string>
     <string name="settings_dev_sdk_path_auto">Ավտոմատ հայտնաբերված</string>
     <string name="settings_dev_sdk_not_found">Android SDK-ն չի գտնվել: Սահմանեք ANDROID_HOME-ը կամ փնտրեք SDK թղթապանակը</string>

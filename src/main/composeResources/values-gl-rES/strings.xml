@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Validación da pegada dixital</string>
     <string name="settings_dev_validate_desc">Validar que cada match() coincida con un só método (parcheo máis lento, para probas de parcheo)</string>
     <string name="settings_dev_verify_sdk_label">Verificación do SDK de Android</string>
-    <string name="settings_dev_verify_sdk_desc">Verificar o DEX e o APK parcheados coas ferramentas do Android SDK (d8, zipalign). Pode informar de falsos positivos</string>
+    <string name="settings_dev_verify_sdk_desc">Verificar o DEX e o APK parcheados coas ferramentas do Android SDK (d8, zipalign). Ignóranse os problemas de DEX que a aplicación orixinal xa tenacity</string>
     <string name="settings_dev_sdk_path_label">Directorio do Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Detectado automaticamente</string>
     <string name="settings_dev_sdk_not_found">Non se atopou o Android SDK. Estableza ANDROID_HOME ou busque o directorio do SDK</string>

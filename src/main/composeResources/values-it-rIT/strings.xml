@@ -861,7 +861,7 @@
     <string name="settings_dev_validate_label">Validazione impronta</string>
     <string name="settings_dev_validate_desc">Valida che ogni match() corrisponda a un solo metodo (patching più lento, per il test delle patch)</string>
     <string name="settings_dev_verify_sdk_label">Verifica Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Verifica il DEX e l'APK patchati con gli strumenti dell'SDK di Android (d8, zipalign). Potrebbero essere segnalati falsi positivi</string>
+    <string name="settings_dev_verify_sdk_desc">Verifica il DEX e l'APK patchati con gli strumenti Android SDK (d8, zipalign). I problemi DEX già presenti nell'app originale vengono ignorati</string>
     <string name="settings_dev_sdk_path_label">Directory dell'SDK di Android</string>
     <string name="settings_dev_sdk_path_auto">Rilevato automaticamente</string>
     <string name="settings_dev_sdk_not_found">SDK di Android non trovato. Imposta ANDROID_HOME o sfoglia per trovare la directory dell'SDK</string>

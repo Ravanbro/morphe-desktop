@@ -129,7 +129,7 @@
     <string name="adb_error_storage">デバイスのストレージ容量が不足しています</string>
     <string name="adb_error_invalid_apk">無効な APK ファイル</string>
     <string name="adb_error_no_certificates">APK が正しく署名されていません</string>
-    <string name="adb_error_update_incompatible">互換性のないアップデートです。署名が一致しません。まず、すべてのユーザーとプロファイル（例：仕事用プロファイル、プライベートスペース、セキュアフォルダ）から既存のアプリをアンインストールしてください</string>
+    <string name="adb_error_update_incompatible">互換性のないアップデートです。署名が一致しません。まず、すべてのユーザーおよびプロファイル（例：仕事用プロファイル、プライベート スペース、セキュア フォルダ）から既存のアプリをアンインストールしてください</string>
     <string name="adb_error_user_restricted">ユーザー設定によりインストールが制限されています</string>
     <string name="adb_error_verification_failure">パッケージの検証に失敗しました</string>
     <string name="adb_error_generic">インストールに失敗しました: %1$s</string>
@@ -895,7 +895,7 @@
     <string name="settings_dev_validate_label">フィンガープリント検証</string>
     <string name="settings_dev_validate_desc">各 match() が 1 つのメソッドのみに一致することを検証します（パッチテストのため、パッチ適用が遅くなります）</string>
     <string name="settings_dev_verify_sdk_label">Android SDK 検証</string>
-    <string name="settings_dev_verify_sdk_desc">Android SDK ツール (d8, zipalign) でパッチ済みの DEX および APK を検証します。誤検知が報告される場合があります</string>
+    <string name="settings_dev_verify_sdk_desc">Android SDK ツール（d8、zipalign）を使用して、パッチ適用済みの DEX および APK を検証します。元のアプリにすでに存在する DEX の問題は無視されます</string>
     <string name="settings_dev_sdk_path_label">Android SDK ディレクトリ</string>
     <string name="settings_dev_sdk_path_auto">自動検出済み</string>
     <string name="settings_dev_sdk_not_found">Android SDK が見つかりません。ANDROID_HOME を設定するか、SDK ディレクトリを参照してください</string>

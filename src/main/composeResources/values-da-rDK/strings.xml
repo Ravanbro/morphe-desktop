@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Fingeraftryksvalidering</string>
     <string name="settings_dev_validate_desc">Valider at hvert match() kun matcher én metode (langsommere patching, til patch-testning)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK-verifikation</string>
-    <string name="settings_dev_verify_sdk_desc">Verificer patchet DEX og APK med Android SDK-værktøjer (d8, zipalign). Kan rapportere falske positiver</string>
+    <string name="settings_dev_verify_sdk_desc">Verificer patchet DEX og APK med Android SDK-værktøjer (d8, zipalign). DEX-problemer, som den oprindelige app allerede har, ignoreres</string>
     <string name="settings_dev_sdk_path_label">Android SDK-mappe</string>
     <string name="settings_dev_sdk_path_auto">Autodetekteret</string>
     <string name="settings_dev_sdk_not_found">Android SDK blev ikke fundet. Indstil ANDROID_HOME eller gennemse efter SDK-mappen</string>

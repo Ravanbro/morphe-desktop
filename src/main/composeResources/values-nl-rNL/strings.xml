@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Vingerafdrukvalidatie</string>
     <string name="settings_dev_validate_desc">Valideer dat elke match() slechts één methode overeenkomt (trager patchen, voor patch-testen)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK-verificatie</string>
-    <string name="settings_dev_verify_sdk_desc">Verifieer gepatchte DEX en APK met Android SDK-tools (d8, zipalign). Kan vals-positieven rapporteren</string>
+    <string name="settings_dev_verify_sdk_desc">Verifieer gepatchte DEX en APK met Android SDK-tools (d8, zipalign). DEX-problemen die de originele app al heeft, worden genegeerd</string>
     <string name="settings_dev_sdk_path_label">Android SDK-map</string>
     <string name="settings_dev_sdk_path_auto">Automatisch gedetecteerd</string>
     <string name="settings_dev_sdk_not_found">Android SDK niet gevonden. Stel ANDROID_HOME in of blader naar de SDK-map</string>

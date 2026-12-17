@@ -130,7 +130,7 @@
     <string name="adb_error_invalid_apk">Yanlış APK faylı</string>
     <string name="adb_error_no_certificates">APK düzgün imzalanmayıb</string>
     <string name="adb_error_update_incompatible">Uyğunsuz yenilənmə, imzalar üst-üstə düşmür. Əvvəlcə mövcud tətbiqi hər bir istifadəçidən və profildən (məsələn, iş profili, Şəxsi Məkan, Təhlükəsiz Qovluq) silin</string>
-    <string name="adb_error_user_restricted">Quraşdırma istifadəçi parametrləri ilə məhdudlaşdırılıb</string>
+    <string name="adb_error_user_restricted">Quraşdırma istifadəçi tənzimləmələri ilə məhdudlaşdırılıb</string>
     <string name="adb_error_verification_failure">Paketin doğrulanması uğursuz oldu</string>
     <string name="adb_error_generic">Quraşdırma uğursuz oldu: %1$s</string>
     <string name="adb_error_not_found">ADB tapılmadı. Xahiş olunur Android SDK Platform Tools quraşdırın</string>
@@ -345,10 +345,10 @@
     <string name="patch_selection_strip_keep_all_headline">Təmizləməyə ehtiyac yoxdur</string>
     <string name="patch_selection_strip_keep_all_detail">saxlama siyahısı bu APK-dakı bütün arxitekturaları əhatə edir</string>
     <string name="patch_selection_strip_fallback_headline">Ehtiyat rejim, hamısı saxlanılır</string>
-    <string name="patch_selection_strip_fallback_detail">üstünlük verilən arxitekturalar yoxdur, Kitabxanaları təmizlə parametrlərini gözdən keçirin</string>
+    <string name="patch_selection_strip_fallback_detail">üstünlük verilən arxitekturalar yoxdur, Kitabxanaları təmizlə tənzimləmələrini gözdən keçir</string>
     <string name="patch_selection_strip_will_strip_headline">Yerli kitabxanalar təmizlənir</string>
     <string name="patch_selection_strip_will_strip_detail">yalnız siyahıdakı arxitekturalar saxlanılır</string>
-    <string name="patch_selection_strip_settings_hint">· Parametrlər → Kitabxanaları təmizlə</string>
+    <string name="patch_selection_strip_settings_hint">· Tənzimləmələr → Kitabxanaları təmizlə</string>
     <string name="patch_selection_arch_keep">saxla</string>
     <string name="patch_selection_arch_strip">təmizlə</string>
     <string name="patch_selection_arch_not_in_apk">apk-da yoxdur</string>
@@ -465,7 +465,7 @@
     <string name="result_cleanup_auto_enabled">Avto-təmizləmə aktivdir</string>
     <string name="result_cleanup_freed">%1$s boşaldıldı</string>
     <string name="result_adb_disabled_title">ADB qapalıdır. Cihazda quraşdırma qapalıdır</string>
-    <string name="result_adb_disabled_subtitle">Yamaqlanmış APK-ları birbaşa göndərmək üçün Parametrlərdən ADB-ni aktiv edin</string>
+    <string name="result_adb_disabled_subtitle">Yamaqlanmış APK-ları birbaşa göndərmək üçün Tənzimləmələrdən ADB-ni aktiv et</string>
     <!-- Batch Patching -->
     <string name="batch_patch_title">Toplu yamaqlama</string>
     <string name="batch_patch_preparing">Toplu növbəni hazırlayır...</string>
@@ -746,7 +746,7 @@
     <string name="patch_source_dialog_priority_down">Aşağı daşı</string>
     <string name="patch_source_dialog_move_to">#%1$d-yə, %2$s-dən əvvələ köçür</string>
     <string name="patch_source_dialog_new_tag">Yeni</string>
-    <string name="patch_source_dialog_prerelease_warning">İlkin buraxılış versiyaları qeyri-stabil ola bilər və ya yamaları poza bilər</string>
+    <string name="patch_source_dialog_prerelease_warning">İlkin buraxılış versiyaları qeyri-stabil ola bilər və ya yamaqları poza bilər</string>
     <string name="patch_source_dialog_no_mpp">.mpp tapılmadı</string>
     <string name="patch_source_dialog_no_releases">Hələ ki, heç bir buraxılış yoxdur</string>
     <string name="patch_source_dialog_unreachable">Ona qoşulmaq mümkün olmadı</string>
@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Barmaq izi təsdiqlənməsi</string>
     <string name="settings_dev_validate_desc">Hər bir match() şablonunun yalnız bir metoda uyğun gəldiyini təsdiqlə (daha yavaş yamaqlama, yamaq sınağı üçün)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK təsdiqlənməsi</string>
-    <string name="settings_dev_verify_sdk_desc">Android SDK alətləri (d8, zipalign) ilə yamaqlanmış DEX və APK-nı təsdiqlə. Saxta müsbət nəticələr verə bilər</string>
+    <string name="settings_dev_verify_sdk_desc">Yamaqlanmış DEX və APK-nı Android SDK alətləri (d8, zipalign) ilə təsdiqlə. Orijinal tətbiqdə artıq mövcud olan DEX problemləri nəzərə alınmır</string>
     <string name="settings_dev_sdk_path_label">Android SDK qovluğu</string>
     <string name="settings_dev_sdk_path_auto">Avtomatik aşkarlandı</string>
     <string name="settings_dev_sdk_not_found">Android SDK tapılmadı. ANDROID_HOME təyin edin və ya SDK qovluğuna baxın</string>

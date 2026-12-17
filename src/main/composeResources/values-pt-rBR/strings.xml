@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Validação de impressão digital</string>
     <string name="settings_dev_validate_desc">Valida se cada match() corresponde a apenas um método (modificação mais lenta, para fim de testes)</string>
     <string name="settings_dev_verify_sdk_label">Verificação do Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Verifique o DEX e o APK modificados com as ferramentas do Android SDK (d8, zipalign). Podem ocorrer falsos positivos</string>
+    <string name="settings_dev_verify_sdk_desc">Verificar DEX e APK modificados com as ferramentas do SDK do Android (d8, zipalign). Problemas no DEX que o aplicativo original já possui são ignorados</string>
     <string name="settings_dev_sdk_path_label">Diretório do Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Detectado automaticamente</string>
     <string name="settings_dev_sdk_not_found">Android SDK não encontrado. Defina ANDROID_HOME ou procure pelo diretório do SDK</string>

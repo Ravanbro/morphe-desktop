@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Sormenjäljen vahvistus</string>
     <string name="settings_dev_validate_desc">Varmista, että jokainen match() vastaa vain yhtä metodia (hidastaa paikkausta, tarkoitettu paikkaustestaukseen)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK -varmentaminen</string>
-    <string name="settings_dev_verify_sdk_desc">Varmista muokattu DEX ja APK Android SDK -työkaluilla (d8, zipalign). Voi ilmoittaa vääriä positiivisia tuloksia</string>
+    <string name="settings_dev_verify_sdk_desc">Varmista muokatut DEX- ja APK-tiedostot Android SDK -työkaluilla (d8, zipalign). Alkuperäisen sovelluksen jo olemassa olevat DEX-ongelmat jätetään huomioimatta</string>
     <string name="settings_dev_sdk_path_label">Android SDK -hakemisto</string>
     <string name="settings_dev_sdk_path_auto">Automaattisesti tunnistettu</string>
     <string name="settings_dev_sdk_not_found">Android SDK:ta ei löytynyt. Aseta ANDROID_HOME tai etsi SDK-hakemisto</string>

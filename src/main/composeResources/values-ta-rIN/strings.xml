@@ -893,7 +893,7 @@
     <string name="settings_dev_validate_label">கைரேகை சரிபார்ப்பு</string>
     <string name="settings_dev_validate_desc">ஒவ்வொரு match()-உம் ஒரு மெத்தடை மட்டுமே பொருத்துகிறது என்பதை சரிபார்க்கவும் (மெதுவான பேட்ச்சிங், பேட்ச் சோதனைக்காக)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK சரிபார்ப்பு</string>
-    <string name="settings_dev_verify_sdk_desc">Android SDK கருவிகளை (d8, zipalign) பயன்படுத்தி பேட்ச் செய்யப்பட்ட DEX மற்றும் APK-வை சரிபார்க்கவும். இது தவறான நேர்மறை முடிவுகளை அறிக்கையிடக்கூடும்</string>
+    <string name="settings_dev_verify_sdk_desc">Android SDK கருவிகளைப் (d8, zipalign) பயன்படுத்தி மாற்றியமைக்கப்பட்ட DEX மற்றும் APK-வை சரிபார்க்கவும். அசல் செயலியில் ஏற்கனவே உள்ள DEX சிக்கல்கள் புறக்கணிக்கப்படும்</string>
     <string name="settings_dev_sdk_path_label">Android SDK கோப்பகம்</string>
     <string name="settings_dev_sdk_path_auto">தானாகக் கண்டறியப்பட்டது</string>
     <string name="settings_dev_sdk_not_found">Android SDK கண்டறியப்படவில்லை. ANDROID_HOME-ஐ அமைக்கவும் அல்லது SDK கோப்பகத்தைத் தேடவும்</string>

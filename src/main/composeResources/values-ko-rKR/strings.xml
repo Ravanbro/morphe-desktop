@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">지문 검증</string>
     <string name="settings_dev_validate_desc">각 match()가 단 하나의 메서드와만 일치하는지 검증합니다 (패치 속도가 느려지며, 패치 테스트용으로 사용됩니다)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK 확인</string>
-    <string name="settings_dev_verify_sdk_desc">Android SDK 도구(d8, zipalign)를 사용하여 패치된 DEX 및 APK를 확인합니다. 오탐이 보고될 수 있습니다</string>
+    <string name="settings_dev_verify_sdk_desc">Android SDK 도구(d8, zipalign)를 사용하여 패치된 DEX 및 APK를 검증합니다. 원본 앱에 이미 존재하는 DEX 문제는 무시됩니다</string>
     <string name="settings_dev_sdk_path_label">Android SDK 디렉토리</string>
     <string name="settings_dev_sdk_path_auto">자동 감지됨</string>
     <string name="settings_dev_sdk_not_found">Android SDK를 찾을 수 없습니다. ANDROID_HOME을 설정하거나 SDK 디렉토리를 찾아보세요</string>

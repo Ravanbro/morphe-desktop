@@ -129,7 +129,7 @@
     <string name="adb_error_storage">Seadmes ei ole piisavalt salvestusruumi</string>
     <string name="adb_error_invalid_apk">Kehtetu APK-fail</string>
     <string name="adb_error_no_certificates">APK ei ole korralikult allkirjastatud</string>
-    <string name="adb_error_update_incompatible">Ü layupamat update, allkirjad ei üksa. Eemaldage rakendus esmalt kõigilt kasutajatelt ja profiilidelt (nt töötamise profiil, privaatne ruum, turvaline kaust)</string>
+    <string name="adb_error_update_incompatible">Ühildumatu värskendus, allkirjad ei ühti. Eemaldage rakendus esmalt kõigilt kasutajatelt ja profiilidelt (nt töötamise profiil, privaatne ruum, turvaline kaust)</string>
     <string name="adb_error_user_restricted">Paigaldamine on piiratud kasutaja seadete tõttu</string>
     <string name="adb_error_verification_failure">Paketi kontrollimine nurjus</string>
     <string name="adb_error_generic">Paigaldamine nurjus: %1$s</string>
@@ -218,7 +218,7 @@
     <string name="home_app_row_on_device_with_version">Seadmes · v%1$s</string>
     <string name="home_app_row_on_device_not_signed">Seadmes · pole Morphe-allkirjastatud</string>
     <string name="home_app_row_on_device_with_version_not_signed">Seadmes · v%1$s · pole Morphe-allkirjastatud</string>
-    <string name="home_app_row_patched_as">Paigatud kui %1$s</string>
+    <string name="home_app_row_patched_as">Parandatud versioonina %1$s</string>
     <string name="home_app_row_update_available_badge">Uuendus saadaval</string>
     <string name="home_app_row_modified_badge">Muudetud</string>
     <string name="home_app_row_apk_missing_badge">APK puudub</string>
@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Sõrmejälgede valideerimine</string>
     <string name="settings_dev_validate_desc">Valideeri, et iga match() vastaks ainult ühe meetodiga (aeglasem patchimine, mõeldud patchide testimiseks)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK verifitseerimine</string>
-    <string name="settings_dev_verify_sdk_desc">Kontrollige paigutatud DEX-i ja APK-d Android SDK tööriistadega (d8, zipalign). Võib raportida valseid positiivseid tulemusi</string>
+    <string name="settings_dev_verify_sdk_desc">Kinnita paigutatud DEX ja APK Android SDK tööriistadega (d8, zipalign). DEX-probleemid, mis olid algses rakenduses juba olemas, jäetakse tähelepanemata</string>
     <string name="settings_dev_sdk_path_label">Android SDK kataloog</string>
     <string name="settings_dev_sdk_path_auto">Automaatselt tuvastatud</string>
     <string name="settings_dev_sdk_not_found">Android SDK-d ei leitud. Määrake ANDROID_HOME või otsige SDK kataloogi</string>

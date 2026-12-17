@@ -862,7 +862,7 @@
     <string name="settings_dev_validate_label">Ujjlenyomat ellenőrzése</string>
     <string name="settings_dev_validate_desc">Ellenőrzi, hogy minden match() csak egyetlen metódához tartozik (lassabb patching, patch teszteléshez)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK ellenőrzése</string>
-    <string name="settings_dev_verify_sdk_desc">Ellenőrizze a módosított DEX-et és APK-t az Android SDK eszközökkel (d8, zipalign). Lehetséges hamis pozitív eredmények</string>
+    <string name="settings_dev_verify_sdk_desc">Ellenőrizze a módosított DEX és APK fájlokat az Android SDK eszközökkel (d8, zipalign). Az eredeti alkalmazásban már meglévő DEX problémák figyelmen maradnak</string>
     <string name="settings_dev_sdk_path_label">Android SDK könyvtár</string>
     <string name="settings_dev_sdk_path_auto">Automatikusan érzékelve</string>
     <string name="settings_dev_sdk_not_found">Android SDK nem található. Állítsa be az ANDROID_HOME változót, vagy keresse meg az SDK könyvtárát</string>

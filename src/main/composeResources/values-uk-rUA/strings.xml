@@ -129,7 +129,7 @@
     <string name="adb_error_storage">Недостатньо місця на пристрої</string>
     <string name="adb_error_invalid_apk">Некоректний файл APK</string>
     <string name="adb_error_no_certificates">APK підписано неправильно</string>
-    <string name="adb_error_update_incompatible">Несумісне оновлення, підписи не збігаються. Спочатку видаліть існуючий застосунок для всіх користувачів і профілів (наприклад, робочого профілю, Приватного простору, Захищеної папки)</string>
+    <string name="adb_error_update_incompatible">Несумісне оновлення, підписи не збігаються. Спочатку видаліть наявний застосунок для всіх користувачів і профілів (наприклад, робочого профілю, Приватного простору, Захищеної папки)</string>
     <string name="adb_error_user_restricted">Встановлення обмежено налаштуваннями користувача</string>
     <string name="adb_error_verification_failure">Не вдалося перевірити пакет</string>
     <string name="adb_error_generic">Не вдалося встановити: %1$s</string>
@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Перевірка відбитків</string>
     <string name="settings_dev_validate_desc">Перевіряє, що кожен match() відповідає лише одному методу (повільніший патчинг, для тестування патчів)</string>
     <string name="settings_dev_verify_sdk_label">Перевірка Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Перевіряє пропатчені DEX та APK за допомогою інструментів Android SDK (d8, zipalign). Може давати хибні спрацювання</string>
+    <string name="settings_dev_verify_sdk_desc">Перевіряє пропатчені DEX та APK за допомогою інструментів Android SDK (d8, zipalign). Проблеми DEX, які вже були в оригінальному застосунку, ігноруються</string>
     <string name="settings_dev_sdk_path_label">Тека Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Визначено автоматично</string>
     <string name="settings_dev_sdk_not_found">Android SDK не знайдено. Задайте ANDROID_HOME або виберіть теку SDK вручну</string>

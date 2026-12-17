@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Hatz-marken balidazioa</string>
     <string name="settings_dev_validate_desc">Balidatu match() bakoitzak metodo bakarra soilik aurkitzen duela (patching motelagoa, patch probetarako)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK egiaztapena</string>
-    <string name="settings_dev_verify_sdk_desc">Egiaztatu patched DEX eta APK fitxategiak Android SDK tresnekin (d8, zipalign). Positibo faltsuak txostena dezake</string>
+    <string name="settings_dev_verify_sdk_desc">Egiaztatu patched DEX eta APK fitxategiak Android SDK tresnekin (d8, zipalign). Jatorrizko aplikazioak jada dituen DEX arazoak ez dira kontuan hartzen</string>
     <string name="settings_dev_sdk_path_label">Android SDK direktorioa</string>
     <string name="settings_dev_sdk_path_auto">Automatikoki detektatua</string>
     <string name="settings_dev_sdk_not_found">Android SDK ez da aurkitu. Ezarri ANDROID_HOME edo arakatu SDK direktorioa</string>

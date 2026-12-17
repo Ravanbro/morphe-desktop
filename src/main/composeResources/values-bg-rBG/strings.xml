@@ -898,7 +898,7 @@
     <string name="settings_dev_validate_label">Валидиране на отпечатъка</string>
     <string name="settings_dev_validate_desc">Валидирайте, че всяко match() съвпада само с един метод (по-бавно пачване, за тестване на пачове)</string>
     <string name="settings_dev_verify_sdk_label">Проверка на Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Проверете пачнатия DEX и APK с инструментите на Android SDK (d8, zipalign). Възможно е да се докладват фалшиви положителни резултати</string>
+    <string name="settings_dev_verify_sdk_desc">Проверете пачнатия DEX и APK с инструментите на Android SDK (d8, zipalign). Проблемите с DEX, които оригиналното приложение вече има, се игнорират</string>
     <string name="settings_dev_sdk_path_label">Директория на Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Автоматично открит</string>
     <string name="settings_dev_sdk_not_found">Android SDK не е намерен. Задайте ANDROID_HOME или потърсете директорията на SDK</string>

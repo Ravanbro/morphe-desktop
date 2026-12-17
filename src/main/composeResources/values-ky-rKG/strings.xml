@@ -861,7 +861,7 @@
     <string name="settings_dev_validate_label">Мандап изин берүүнү текшерүү</string>
     <string name="settings_dev_validate_desc">Ар бир match() бир гана методго дал келерин текшерүү (патчтоону жайлатат, патчти сыноо үчүн)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK текшерүүсү</string>
-    <string name="settings_dev_verify_sdk_desc">Патчтелген DEX жана APK файлдарын Android SDK куралдары (d8, zipalign) менен текшерүү. Жалган оң жыйынтыктарды бериши мүмкүн</string>
+    <string name="settings_dev_verify_sdk_desc">Патчтелген DEX жана APK файлдарын Android SDK куралдары (d8, zipalign) менен текшерүү. Түп нуска колдонмодогу DEX көйгөйлөрү эске алынбайт</string>
     <string name="settings_dev_sdk_path_label">Android SDK директориясы</string>
     <string name="settings_dev_sdk_path_auto">Автоматтык түрдө аныкталган</string>
     <string name="settings_dev_sdk_not_found">Android SDK табылган жок. ANDROID_HOME параметрин орнотуңуз же SDK директориясын издеңиз</string>

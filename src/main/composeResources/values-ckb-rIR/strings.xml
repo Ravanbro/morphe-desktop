@@ -898,7 +898,7 @@
     <string name="settings_dev_validate_label">سەلماندنی پەنجەمۆر</string>
     <string name="settings_dev_validate_desc">سەلماندنی ئەوەی کە هەر match() تەنها لەگەڵ یەک میتۆد بگونجێت (پاتچکردنەکە خاوتر دەبێت، بۆ تاقیکردنەوەی پاتچ)</string>
     <string name="settings_dev_verify_sdk_label">پشکنینی Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">پشکنینی DEX و APKی چاککراوە بە ئامرازەکانی Android SDK d8, zipalign. ڕەنگە ڕاپۆرتی هەڵەی ئەرێنی (false positives) بدات</string>
+    <string name="settings_dev_verify_sdk_desc">DEX و APK چاککراوەکان بە ئامرازەکانی Android SDK (d8, zipalign) پشتڕاست بکەرەوە. ئەو کێشانەی DEX کە بەرەتا لە ئەپڵیکەیشنی ڕەسەنەکەدا هەبوون پشتگوێ دەکرێن</string>
     <string name="settings_dev_sdk_path_label">دایرێکتۆری Android SDK</string>
     <string name="settings_dev_sdk_path_auto">بە شێوەیەکی ئۆتۆماتیکی دۆزراوەتەوە</string>
     <string name="settings_dev_sdk_not_found">Android SDK نەدۆزرایەوە. ANDROID_HOME دابنێ یان گەڕان بۆ دایرێکتۆری SDK بکە</string>

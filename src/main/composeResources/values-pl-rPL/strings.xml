@@ -742,7 +742,7 @@
     <string name="patch_source_dialog_via_dev_bundle">Plik pakietu w gałęzi dev, startuje na wersji przedpremierowej</string>
     <string name="patch_source_dialog_via_main_bundle">Plik pakietu w gałęzi main</string>
     <string name="patch_source_dialog_via_other_bundle">Plik pakietu w gałęzi %1$s, zawsze wczytuje tę gałąź</string>
-    <string name="patch_source_dialog_priority_tooltip">Priorytet. Wpisz liczbę lub użyj ⌥← / ⌥→</string>
+    <string name="patch_source_dialog_priority_tooltip">Priorytet. Wprowadź liczbę lub użyj ⌥← / ⌥→</string>
     <string name="patch_source_dialog_priority_up">Przenieś w górę</string>
     <string name="patch_source_dialog_priority_down">Przenieś w dół</string>
     <string name="patch_source_dialog_move_to">Przenieś na pozycję #%1$d, przed %2$s</string>
@@ -895,7 +895,7 @@
     <string name="settings_dev_validate_label">Walidacja sygnatur</string>
     <string name="settings_dev_validate_desc">Sprawdzaj, czy każde wywołanie match() pasuje tylko do jednej metody (wolniejsze modyfikowanie, przeznaczone do testowania modyfikacji)</string>
     <string name="settings_dev_verify_sdk_label">Weryfikacja Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Weryfikuj zmodyfikowane pliki DEX i APK za pomocą narzędzi Android SDK (d8, zipalign). Może zgłaszać fałszywe alarmy</string>
+    <string name="settings_dev_verify_sdk_desc">Weryfikuj zmodyfikowane pliki DEX i APK za pomocą narzędzi Android SDK (d8, zipalign). Problemy z DEX występujące już w oryginalnej aplikacji są ignorowane</string>
     <string name="settings_dev_sdk_path_label">Katalog Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Wykryto automatycznie</string>
     <string name="settings_dev_sdk_not_found">Nie znaleziono Android SDK. Ustaw zmienną ANDROID_HOME lub wskaż katalog SDK ręcznie</string>

@@ -861,7 +861,7 @@
     <string name="settings_dev_validate_label">Staðfesting á fingrafori</string>
     <string name="settings_dev_validate_desc">Staðfestir að hvert match() passi við eina aðferð (hægari plástrun, fyrir prófanir á breytistillingum)</string>
     <string name="settings_dev_verify_sdk_label">Staðfesting á Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Staðfestu lagaða DEX og APK með Android SDK tólum (d8, zipalign). Getur gefið rangar já-svör</string>
+    <string name="settings_dev_verify_sdk_desc">Staðfestu breyttan DEX og APK með Android SDK tólum (d8, zipalign). DEX vandamál sem upprunalega forritið hefur þegar eru slekt</string>
     <string name="settings_dev_sdk_path_label">Android SDK-mappa</string>
     <string name="settings_dev_sdk_path_auto">Sjálfkrafa greint</string>
     <string name="settings_dev_sdk_not_found">Android SDK fannst ekki. Stilltu ANDROID_HOME eða veldu SDK-möppu</string>

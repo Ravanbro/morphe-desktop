@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Ukuqinisekisa iminwe</string>
     <string name="settings_dev_validate_desc">Qinisekisa ukuthi i-match() ngayinye ihambisana nendlela eyodwa kuphela (ukupatcha kuthatha isikhathi eside, ukuhlolwa kwe-patch)</string>
     <string name="settings_dev_verify_sdk_label">Ukuqinisekisa i-Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Hlola iDEX ne-APK ezilungisiwe ngamathuluzi we-Android SDK (d8, zipalign). Kungase kubikeze imiphumela engeyona</string>
+    <string name="settings_dev_verify_sdk_desc">Hlola i-DEX ne-APK epatched ngamathuluzi e-Android SDK (d8, zipalign). Izinkinga ze-DEX ohlelo lokusebenza lwangoku asevele lunazo ziyashiywa</string>
     <string name="settings_dev_sdk_path_label">Indlela yokuqondisa i-Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Tholwe ngokuzenzakalelayo</string>
     <string name="settings_dev_sdk_not_found">I-Android SDK ayitholakali. Setha i-ANDROID_HOME noma udinge indlela yokuqondisa i-SDK</string>

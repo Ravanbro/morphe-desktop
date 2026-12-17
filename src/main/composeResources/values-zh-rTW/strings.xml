@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">指紋驗證</string>
     <string name="settings_dev_validate_desc">驗證每個 match() 僅符合一個方法（修補速度較慢，用於修補程式測試）</string>
     <string name="settings_dev_verify_sdk_label">Android SDK 驗證</string>
-    <string name="settings_dev_verify_sdk_desc">使用 Android SDK 工具（d8、zipalign）驗證已修補的 DEX 和 APK。結果可能出現誤報</string>
+    <string name="settings_dev_verify_sdk_desc">使用 Android SDK 工具（d8、zipalign）驗證已修補的 DEX 和 APK。原始應用程式已有的 DEX 問題將被忽略</string>
     <string name="settings_dev_sdk_path_label">Android SDK 目錄</string>
     <string name="settings_dev_sdk_path_auto">自動偵測</string>
     <string name="settings_dev_sdk_not_found">找不到 Android SDK。請設定 ANDROID_HOME，或瀏覽並選取 SDK 目錄</string>

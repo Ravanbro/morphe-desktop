@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">თითის ანაბეჭდის ვალიდაცია</string>
     <string name="settings_dev_validate_desc">შეამოწმეთ, რომ თითოეული match() შეესაბამება მხოლოდ ერთ მეთოდს (უფრო ნელი პატჩინგი, პატჩის ტესტირებისთვის)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK-ის ვერიფიკაცია</string>
-    <string name="settings_dev_verify_sdk_desc">შეამოწმეთ პატჩირებული DEX და APK Android SDK-ის ხელსაწყოებით (d8, zipalign). შესაძლოა გამოჩნდეს ცრუ დადებითი შედეგები</string>
+    <string name="settings_dev_verify_sdk_desc">გამოიყენეთ Android SDK-ის ხელსაწყოები (d8, zipalign) პატჩირებული DEX და APK ფაილების შესამოწმებლად. ორიგინალი აპლიკაციის უკვე არსებული DEX პრობლემები იგნორირდება</string>
     <string name="settings_dev_sdk_path_label">Android SDK-ის დირექტორია</string>
     <string name="settings_dev_sdk_path_auto">ავტომატურად აღმოჩენილი</string>
     <string name="settings_dev_sdk_not_found">Android SDK ვერ მოიძებნა. დააყენეთ ANDROID_HOME ან მოძებნეთ SDK-ის დირექტორია</string>

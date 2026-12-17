@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">ফিঙ্গারপ্রিন্ট যাচাইকরণ</string>
     <string name="settings_dev_validate_desc">যাচাই করুন যে প্রতিটি match() শুধুমাত্র একটি মেথডের সাথে মেলে (প্যাচিং ধীর হবে, প্যাচ পরীক্ষার জন্য)</string>
     <string name="settings_dev_verify_sdk_label">অ্যান্ড্রয়েড SDK যাচাইকরণ</string>
-    <string name="settings_dev_verify_sdk_desc">Android SDK টুলস (d8, zipalign) দিয়ে প্যাচ করা DEX এবং APK যাচাই করুন। এটি ভুল পজিটিভ রিপোর্ট করতে পারে</string>
+    <string name="settings_dev_verify_sdk_desc">Android SDK টুলস (d8, zipalign) দিয়ে প্যাচ করা DEX এবং APK যাচাই করুন। মূল অ্যাপে আগে থেকে থাকা DEX সমস্যাগুলো উপেক্ষা করা হবে</string>
     <string name="settings_dev_sdk_path_label">Android SDK ডিরেক্টরি</string>
     <string name="settings_dev_sdk_path_auto">স্বয়ংক্রিয়ভাবে শনাক্ত করা হয়েছে</string>
     <string name="settings_dev_sdk_not_found">Android SDK পাওয়া যায়নি। ANDROID_HOME সেট করুন অথবা SDK ডিরেক্টরি ব্রাউজ করুন</string>

@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Валидация отпечатков</string>
     <string name="settings_dev_validate_desc">Проверка того, что каждый match() соответствует только одному методу (более медленный патчинг, для тестирования патчей)</string>
     <string name="settings_dev_verify_sdk_label">Верификация Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Проверять пропатченные DEX и APK с помощью инструментов Android SDK (d8, zipalign). Возможны ложные срабатывания</string>
+    <string name="settings_dev_verify_sdk_desc">Проверять пропатченные DEX и APK с помощью инструментов Android SDK (d8, zipalign). Проблемы с DEX, которые уже были в оригинальном приложении, игнорируются</string>
     <string name="settings_dev_sdk_path_label">Директория Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Определено автоматически</string>
     <string name="settings_dev_sdk_not_found">Android SDK не найден. Установите ANDROID_HOME или выберите каталог SDK вручную</string>

@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Xác thực dấu vân tay</string>
     <string name="settings_dev_validate_desc">Xác thực rằng mỗi match() chỉ khớp với một phương thức (vá chậm hơn, dùng để kiểm tra bản vá)</string>
     <string name="settings_dev_verify_sdk_label">Xác minh Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Xác minh DEX và APK đã vá bằng các công cụ Android SDK (d8, zipalign). Có thể báo cáo nhầm kết quả dương tính giả</string>
+    <string name="settings_dev_verify_sdk_desc">Xác minh DEX và APK đã được vá bằng các công cụ Android SDK (d8, zipalign). Các vấn đề về DEX mà ứng dụng gốc đã có sẽ được bỏ qua</string>
     <string name="settings_dev_sdk_path_label">Thư mục Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Đã tự động phát hiện</string>
     <string name="settings_dev_sdk_not_found">Không tìm thấy Android SDK. Hãy thiết lập ANDROID_HOME hoặc duyệt tìm thư mục SDK</string>

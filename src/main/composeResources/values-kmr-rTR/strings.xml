@@ -863,7 +863,7 @@
     <string name="settings_dev_validate_label">Valîdasyona fingerprints</string>
     <string name="settings_dev_validate_desc">Valîde bike ku her match() tenê bi yek metodê re diheve (patchingê hêdîtir dike, ji bo testkirina patchan)</string>
     <string name="settings_dev_verify_sdk_label">Verîfikasyona Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">DEX û APK yên patched bi amûrên Android SDK d8, zipalign verify bike. Dibe ku raporên şaş bide</string>
+    <string name="settings_dev_verify_sdk_desc">DEX û APKyên hatine çêkirin bi amûrên Android SDK (d8, zipalign) piştrast bike. Pirsgirêkên DEX ên ku aplikasyona orjînal jixwe xwedî wan e tên paşguhkirin</string>
     <string name="settings_dev_sdk_path_label">Dîrektorya Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Bi otomatik hat tespîtkirin</string>
     <string name="settings_dev_sdk_not_found">Android SDK nehat dîtin. ANDROID_HOME mîheng bike yan jî li dîrektorya SDK bigere</string>

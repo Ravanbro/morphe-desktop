@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Validarea amprentei</string>
     <string name="settings_dev_validate_desc">Validează că fiecare match() corespunde unei singure metode (patch-uire mai lentă, pentru testarea patch-urilor)</string>
     <string name="settings_dev_verify_sdk_label">Verificarea Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Verifică DEX și APK patch-uit cu instrumentele Android SDK (d8, zipalign). Pot apărea rezultate fals pozitive</string>
+    <string name="settings_dev_verify_sdk_desc">Verifică DEX și APK patch-uite cu instrumentele Android SDK (d8, zipalign). Problemele DEX pe care aplicația originală le are deja sunt ignorate</string>
     <string name="settings_dev_sdk_path_label">Directorul Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Detectat automat</string>
     <string name="settings_dev_sdk_not_found">Android SDK nu a fost găsit. Setează ANDROID_HOME sau navighează către directorul SDK</string>

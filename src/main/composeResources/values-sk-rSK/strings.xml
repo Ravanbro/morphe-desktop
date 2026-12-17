@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Overenie odtlačku</string>
     <string name="settings_dev_validate_desc">Overiť, či každé match() zodpovedá iba jednej metóde (pomalejšie patchovanie, pre testovanie patchov)</string>
     <string name="settings_dev_verify_sdk_label">Overenie Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Overenie upraveného DEX a APK pomocou nástrojov Android SDK (d8, zipalign). Môžu sa vyskytnúť falošné pozitívy</string>
+    <string name="settings_dev_verify_sdk_desc">Overteďte upravený DEX a APK pomocou nástrojov Android SDK (d8, zipalign). Problémy s DEX, ktoré už pôvodná aplikácia mala, sú ignorované</string>
     <string name="settings_dev_sdk_path_label">Katalóg Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Automaticky detekované</string>
     <string name="settings_dev_sdk_not_found">Android SDK nebolo nájdené. Nastavte ANDROID_HOME alebo vyhľadajte katalóg SDK</string>

@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">اعتبارسنجی اثر انگشت</string>
     <string name="settings_dev_validate_desc">تأیید اینکه هر match() تنها با یک متد مطابقت دارد (پچ کردن کندتر، برای تست پچ)</string>
     <string name="settings_dev_verify_sdk_label">تأیید SDK اندروید</string>
-    <string name="settings_dev_verify_sdk_desc">تأیید DEX و APK پچ شده با ابزارهای Android SDK (d8, zipalign). ممکن است موارد مثبت کاذب گزارش کند</string>
+    <string name="settings_dev_verify_sdk_desc">تأیید DEX و APK پچ شده با ابزارهای Android SDK (d8, zipalign). مشکلاتی که DEX در اپلیکیشن اصلی دارد، نادیده گرفته می‌شوند</string>
     <string name="settings_dev_sdk_path_label">دایرکتوری Android SDK</string>
     <string name="settings_dev_sdk_path_auto">شناسایی خودکار</string>
     <string name="settings_dev_sdk_not_found">Android SDK یافت نشد. ANDROID_HOME را تنظیم کنید یا دایرکتوری SDK را جستجو کنید</string>

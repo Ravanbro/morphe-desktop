@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">የጣት አሻራ ማረጋገጫ</string>
     <string name="settings_dev_validate_desc">እያንዳንዱ match() አንድ ዘዴ ብቻ እንደሚዛመድ ያረጋግጡ (ፓቺንግን ያዘገያል፣ ለፓች ሙከራ)</string>
     <string name="settings_dev_verify_sdk_label">የAndroid SDK ማረጋገጫ</string>
-    <string name="settings_dev_verify_sdk_desc">የተስተካከሉ DEX እና APKን በ Android SDK መሳሪያዎች (d8, zipalign) ያረጋግጡ። የተሳሳቱ ውጤቶችን ሪፖርት ሊያደርግ ይችላል</string>
+    <string name="settings_dev_verify_sdk_desc">የተስተካከሉ DEX እና APKን በAndroid SDK መሳሪያዎች (d8, zipalign) ያረጋግጡ። ዋናው መተግበሪያ አስቀድሞ የነበሩት የDEX ችግሮች ችላ ይባላሉ</string>
     <string name="settings_dev_sdk_path_label">የ Android SDK ማውጫ</string>
     <string name="settings_dev_sdk_path_auto">በራስ-ተለይቷል</string>
     <string name="settings_dev_sdk_not_found">Android SDK አልተገኘም። ANDROID_HOMEን ያዘጋጁ ወይም የ SDK ማውጫውን ይፈልጉ</string>

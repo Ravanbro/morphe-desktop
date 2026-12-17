@@ -868,7 +868,7 @@
     <string name="settings_dev_validate_label">फिंगरप्रिंट सत्यापन</string>
     <string name="settings_dev_validate_desc">सत्यापित करें कि प्रत्येक match() केवल एक मेथड से मेल खाता है (धीमी पैचिंग, पैच टेस्टिंग के लिए)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK सत्यापन</string>
-    <string name="settings_dev_verify_sdk_desc">Android SDK टूल्स (d8, zipalign) से पैच किए गए DEX और APK सत्यापित करें। इससे गलत अलार्म भी आ सकते हैं</string>
+    <string name="settings_dev_verify_sdk_desc">Android SDK टूल्स (d8, zipalign) के साथ पैच किए गए DEX और APK को सत्यापित करें। मूल ऐप में पहले से मौजूद DEX समस्याओं को अनदेखा किया जाता है</string>
     <string name="settings_dev_sdk_path_label">Android SDK निर्देशिका</string>
     <string name="settings_dev_sdk_path_auto">स्वचालित रूप से पता लगाया गया</string>
     <string name="settings_dev_sdk_not_found">Android SDK नहीं मिला। ANDROID_HOME सेट करें या SDK निर्देशिका खोजें</string>

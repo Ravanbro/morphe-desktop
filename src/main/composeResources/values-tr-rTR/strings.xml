@@ -895,7 +895,7 @@
     <string name="settings_dev_validate_label">Parmak izi doğrulama</string>
     <string name="settings_dev_validate_desc">Her match() ifadesinin yalnızca bir metotla eşleştiğini doğrula (daha yavaş yamalar, yama testleri içindir)</string>
     <string name="settings_dev_verify_sdk_label">Android SDK doğrulaması</string>
-    <string name="settings_dev_verify_sdk_desc">Yamalanmış DEX ve APK'yı Android SDK araçlarıyla (d8, zipalign) doğrulayın. Yanlış pozitifler bildirebilir</string>
+    <string name="settings_dev_verify_sdk_desc">Yamalanmış DEX ve APK'yı Android SDK araçlarıyla (d8, zipalign) doğrulayın. Orijinal uygulamanın halihazırda sahip olduğu DEX sorunları yoksayılır</string>
     <string name="settings_dev_sdk_path_label">Android SDK dizini</string>
     <string name="settings_dev_sdk_path_auto">Otomatik olarak algılandı</string>
     <string name="settings_dev_sdk_not_found">Android SDK bulunamadı. ANDROID_HOME'i ayarlayın veya SDK dizini için gözatın</string>

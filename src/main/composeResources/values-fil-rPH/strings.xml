@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Pagpapatunay ng fingerprint</string>
     <string name="settings_dev_validate_desc">I-validate na ang bawat match() ay tumutugma lamang sa isang method (mas mabagal na patching, para sa pag-test ng patch)</string>
     <string name="settings_dev_verify_sdk_label">Pagpapatunay ng Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">I-verify ang patched DEX at APK gamit ang Android SDK tools (d8, zipalign). Maaaring mag-ulat ng mga false positive</string>
+    <string name="settings_dev_verify_sdk_desc">I-verify ang patched DEX at APK gamit ang Android SDK tools (d8, zipalign). Binabalewala ang mga problema sa DEX na mayroon na ang orihinal na app</string>
     <string name="settings_dev_sdk_path_label">Direktoryo ng Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Awtomatikong natukoy</string>
     <string name="settings_dev_sdk_not_found">Hindi nahanap ang Android SDK. I-set ang ANDROID_HOME o hanapin ang SDK directory</string>

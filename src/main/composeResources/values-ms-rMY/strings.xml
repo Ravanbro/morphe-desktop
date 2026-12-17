@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">Pengesahan cap jari</string>
     <string name="settings_dev_validate_desc">Sahkan bahawa setiap match() hanya sepadan dengan satu kaedah (penambalan lebih lambat, untuk ujian tambalan)</string>
     <string name="settings_dev_verify_sdk_label">Pengesahan Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">Sahkan DEX dan APK yang ditampal dengan alat Android SDK (d8, zipalign). Mungkin melaporkan positif palsu</string>
+    <string name="settings_dev_verify_sdk_desc">Sahkan DEX dan APK yang telah ditampal dengan alat Android SDK (d8, zipalign). Masalah DEX yang sedia ada pada aplikasi asal akan diabaikan</string>
     <string name="settings_dev_sdk_path_label">Direktori Android SDK</string>
     <string name="settings_dev_sdk_path_auto">Dikesan secara automatik</string>
     <string name="settings_dev_sdk_not_found">Android SDK tidak ditemui. Tetapkan ANDROID_HOME atau cari direktori SDK</string>

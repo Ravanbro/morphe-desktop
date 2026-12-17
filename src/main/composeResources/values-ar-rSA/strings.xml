@@ -894,7 +894,7 @@
     <string name="settings_dev_validate_label">تحقق البصمة</string>
     <string name="settings_dev_validate_desc">التحقق من أن كل match() يطابق طريقة واحدة فقط (تعديل أبطأ، لاختبار التعديل)</string>
     <string name="settings_dev_verify_sdk_label">تحقق Android SDK</string>
-    <string name="settings_dev_verify_sdk_desc">التحقق من DEX و APK المعدلين باستخدام أدوات Android SDK (d8, zipalign). قد يتم الإبلاغ عن نتائج إيجابية خاطئة</string>
+    <string name="settings_dev_verify_sdk_desc">تحقق من ملفات DEX و APK المعدلة باستخدام أدوات Android SDK (d8، zipalign). يتم تجاهل مشاكل DEX التي كانت موجودة بالفعل في التطبيق الأصلي</string>
     <string name="settings_dev_sdk_path_label">دليل Android SDK</string>
     <string name="settings_dev_sdk_path_auto">تم اكتشافه تلقائيًا</string>
     <string name="settings_dev_sdk_not_found">لم يتم العثور على Android SDK. قم بتعيين ANDROID_HOME أو تصفح دليل SDK</string>
