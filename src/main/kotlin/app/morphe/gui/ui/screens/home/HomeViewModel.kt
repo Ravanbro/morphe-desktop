@@ -436,7 +436,8 @@ class HomeViewModel(
                 installingPackage = null,
                 error = installError,
             )
-            refreshDeviceInfo()
+            // Delete APK after installing may remove the file the home list still points at.
+            if (File(record.outputApkPath).exists()) refreshDeviceInfo() else refreshPatchedState()
         }
     }
 
